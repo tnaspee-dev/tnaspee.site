@@ -1,0 +1,10 @@
+{
+    // worker name
+    "name": "tnaspee-site",
+    // Cloudflare version which the site was tested
+    "compatibility_date": "2026-12-01",
+    "assets": {
+        // lo que se publica
+        "directory": "./public"
+    }
+}

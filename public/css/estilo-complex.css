@@ -1,0 +1,39 @@
+/* ====================== 1. TOKENS ====================== */
+:root {
+   /* de SBleeyoul */
+   --naranja: #ff6035;     /* el acento */
+   --claro: #ece8e8;       /* texto sobre el gradiente */
+
+   /* de Jamie Green */
+   --papel: #fffeeb;      /* fondo crema*/
+   --verde: #e3ee9a;      /* resaltador verde-amarillo */
+
+   /* compartidos */
+   --tinta: #2b2a2a;      /* texto principal */
+   --tinta-suave: #6d6957; /* texto secundario */
+
+   --f-texto: Arial, "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+   --f-mono: "DM Mono", ui-monospace, monospace;
+   --f-serif: "Baskervville", Georgia, serif;
+
+   --radio: 8px;
+   --pixel: 4px;        /* el tamaño de un "pixel" en los marcos */
+}
+
+/* ====================== 2. BASE ====================== */
+* { box-sizing: border-box; }
+
+body {
+   margin: 0;
+   margin-left: 100px;
+   margin-right: 100px;
+   /* background: var(--papel); */
+   color: var(--tinta);
+   font-family: var(--f-texto);
+   font-size: 12px;
+   line-height: 1.5;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+button {font: inherit; color: inherit; }

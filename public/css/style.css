@@ -1,0 +1,54 @@
+body {
+   max-width: 680px;    /* el ancho maximo de la columna */
+   margin: 40px auto;   /* 40px arriba y abajo; "auto" a los lados la centra */
+   padding: 0 16px;     /* aire a los lados en el teléfono */
+}
+
+body {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 15px;
+   line-height: 1.3;
+   color: #000;
+   background: #fff;
+}
+
+h1, h2 {
+   font-size: 1em;
+   margin: 0 0 1em;
+}
+h2 {
+   margin-top: 2em;
+   text-decoration: underline;
+}
+
+/* ===== LINKS ===== */
+a {
+   color: #1a55c4;
+}
+a:hover {
+   color: #000;
+}
+a:visited{
+   color: #5b1ac4;
+}
+
+/* ===== LINES AND LISTS ===== */
+hr {
+   border: 0;
+   border-top: 1px solid #999;
+   margin: 2em 0;
+}
+.list {
+   list-style: none;
+   padding: 0;
+}
+.list li {
+   margin-bottom: 1em;
+}
+
+/* ===== IMAGE ===== */
+img {
+   display: block;
+   width: 100%;
+   height: auto;
+}

@@ -1,5 +1,5 @@
 body {
-   max-width: 600px;    /* el ancho maximo de la columna */
+   max-width: 640px;    /* el ancho maximo de la columna */
    margin: 40px auto;   /* 40px arriba y abajo; "auto" a los lados la centra */
    padding: 0 16px;     /* aire a los lados en el teléfono */
 }

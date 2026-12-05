@@ -52,3 +52,20 @@ img {
    width: 100%;
    height: auto;
 }
+
+/* ===== DARK MODE ===== */
+@media (prefers-color-scheme: dark) {
+   body {
+      color: #eee;
+      background: #111;
+   }
+   a {
+      color: #8db1ff;
+   }
+   a:hover {
+      color: #fff;
+   }
+   a:visited{
+      color: #5b1ac4;
+   }
+}

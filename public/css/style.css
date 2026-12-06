@@ -1,5 +1,5 @@
 body {
-   max-width: 640px;    /* el ancho maximo de la columna */
+   max-width: 680px;    /* el ancho maximo de la columna */
    margin: 40px auto;   /* 40px arriba y abajo; "auto" a los lados la centra */
    padding: 0 16px;     /* aire a los lados en el teléfono */
 }
@@ -59,6 +59,14 @@ img {
 .hover_img a { position:relative; }
 .hover_img a span { position:absolute; display:none; z-index:99; }
 .hover_img a:hover span { display:block; }
+/* Cap the size of the image */
+.hover_img a span img {
+   max-width: 300px;
+   max-height: 300px;
+   width: auto;
+   height: auto;
+   display: block;
+}
 
 
 /* ===== DARK MODE ===== */

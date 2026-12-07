@@ -85,3 +85,25 @@ img {
       color: #5b1ac4;
    }
 }
+
+
+/* ===== PROJECT COLUMNS ===== */
+.content-row {
+   display: flex;
+   gap: 2rem;
+   align-items: flex-start;
+}
+
+.text-col { flex: 3; } /* flex adjusts the width/proportion */
+.vid-col { flex: 2; position: sticky; top: 1rem;} /* sticky keeps the video in view while scrolling */
+
+.vid-col iframe {
+   width: 100%;
+   aspect-ratio: 16/9;
+   border: 0;
+}
+/* On phones, stack the video below the text */
+@media (max-width: 768px) {
+   .content-row {flex-direction: column;}
+   .vid-col {position: static; width: 100%;}
+}
